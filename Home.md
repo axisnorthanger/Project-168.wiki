@@ -1,6 +1,6 @@
 # Project-168
 
-div class="container">
+    <div class="container">
         <h1>Project-168</h1>
         <p class="subtitle">A repository for the 168-System and related esoteric computing projects.</p>
 
